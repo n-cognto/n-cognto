@@ -8,7 +8,7 @@
   </p>
 
   <p>
-    <strong>📞 Contact:</strong> +254 113 169 506 | +254 768 588 224
+    <strong>📞 Contact:</strong> +254 113 169 506 | +254 182 713 561
   </p>
 
   <!-- Social badges -->
@@ -50,11 +50,10 @@ End-to-end architecture, RBAC, auth flows, query optimization, security hardenin
 
 | Category            | Technologies                                                                |
 |---------------------|-----------------------------------------------------------------------------|
-| Languages           | Python · TypeScript / JavaScript · Solidity · SQL                           |
+| Languages           | Python · TypeScript / JavaScript · SQL                           |
 | Backend & APIs      | Node.js / Express · Django · REST & GraphQL                                 |
 | Databases & Infra   | PostgreSQL · Docker · Linux · Nginx                                         |
 | Security & Pentest  | Kali Linux · Metasploit · Burp Suite · Wireshark                            |
-| Blockchain          | Ethereum · Solidity · Smart contract auditing                               |
 | AI & Agents         | LangGraph · RAG pipelines · Hugging Face · OpenAI APIs                      |
 
 </div>
@@ -63,16 +62,14 @@ End-to-end architecture, RBAC, auth flows, query optimization, security hardenin
   <br>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">  
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">  
-  <img src="https://img.shields.io/badge/Solidity-363636?style=flat&logo=solidity&logoColor=white" alt="Solidity">  
   <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django">  
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">  
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white" alt="Kali">  
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat&logo=ethereum&logoColor=white" alt="Ethereum">
   <br><br>
 </div>
 
 <div align="center">
   <hr width="50%">
-  <p><strong>Open to security engineering, backend architecture, blockchain, or controlled AI challenges.</strong></p>
+  <p><strong>Open to security engineering, backend architecture, or controlled AI challenges.</strong></p>
   <p>Reach out via LinkedIn, GitHub, or phone.</p>
 </div>
